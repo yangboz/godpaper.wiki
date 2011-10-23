@@ -5,14 +5,23 @@ would degrade all our lives to the point where the sweet release of death would 
 preferable to continuing this mortal existence. Ironically, the absence of those I refer to
 would all but guarantee this outcome!
 I of course refer here to the constants of the physical world:
+
 G, the gravitational constant, whose vigilance secures us to this very world;
+
 O, oops;
+
 D,electric displacement field,also called the electric flux density;
+
 P,kilogram meter per second (kg m/s);
+
 A,area;
+
 P,pascal (Pa);
+
 E,the electric constant, which gives rise to the properties of the electromagnetic fields our technology depends upon;
+
 R,Electrical resistance;
+
 <h2>Games under "GODPAPER" framework</h2>
 <a href="https://www.mochimedia.com/games/play/_v331">https://www.mochimedia.com/games/play/_v331</a>
 

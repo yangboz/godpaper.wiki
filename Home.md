@@ -6,21 +6,21 @@ preferable to continuing this mortal existence. Ironically, the absence of those
 would all but guarantee this outcome!
 I of course refer here to the constants of the physical world:
 
-G, the gravitational constant, whose vigilance secures us to this very world;
+**G**, the gravitational constant, whose vigilance secures us to this very world;
 
-O, oops;
+**O**, oops;
 
-D,electric displacement field,also called the electric flux density;
+**D**,electric displacement field,also called the electric flux density;
 
-P,kilogram meter per second (kg m/s);
+**P**,kilogram meter per second (kg m/s);
 
-A,area;
+**A**,area;
 
-P,pascal (Pa);
+**P**,pascal (Pa);
 
-E,the electric constant, which gives rise to the properties of the electromagnetic fields our technology depends upon;
+**E**,the electric constant, which gives rise to the properties of the electromagnetic fields our technology depends upon;
 
-R,Electrical resistance;
+**R**,Electrical resistance;
 
 <h2>Games under "GODPAPER" framework</h2>
 <a href="https://www.mochimedia.com/games/play/_v331">https://www.mochimedia.com/games/play/_v331</a>

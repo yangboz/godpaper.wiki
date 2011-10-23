@@ -49,6 +49,8 @@ I don’t know about you, but I’ve ready plenty of flash games where all they 
 
 <h2>Tutorials</h2>
 See:http://blog.lookbackon.com/?p=2469
+<h2>Downloads</h2>
+http://code.google.com/p/godpaper/downloads/list
 <h2>Q & A </h2>
 See:http://www.lookbackon.com/qa/
 <h2>More</h2>

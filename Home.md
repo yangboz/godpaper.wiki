@@ -51,3 +51,5 @@ I don’t know about you, but I’ve ready plenty of flash games where all they 
 See:http://blog.lookbackon.com/?p=2469
 <h2>Q & A </h2>
 See:http://www.lookbackon.com/qa/
+<h2>More</h2>
+See:http://www.godpaper.com/godpaper/index.php/Framework

@@ -14,42 +14,31 @@ P,pascal (Pa);
 E,the electric constant, which gives rise to the properties of the electromagnetic fields our technology depends upon;
 R,Electrical resistance;
 <h2>Games under "GODPAPER" framework</h2>
-<a href="http://www.mochimedia.com/games/_v331/">http://www.mochimedia.com/games/_v331/</a>
+<a href="https://www.mochimedia.com/games/play/_v331">https://www.mochimedia.com/games/play/_v331</a>
 
-<a href="http://www.mochimedia.com/games/_v801648/">http://www.mochimedia.com/games/_v801648/</a>
+<a href="https://www.mochimedia.com/games/play/_v801648">https://www.mochimedia.com/games/play/_v801648</a>
+
+<a href="https://www.mochimedia.com/games/play/_v317464">https://www.mochimedia.com/games/play/_v317464</a>
+
+<a href="https://www.mochimedia.com/games/play/_v93665">https://www.mochimedia.com/games/play/_v93665</a>
+
+<a href="https://www.mochimedia.com/games/play/_v977037">https://www.mochimedia.com/games/play/_v977037</a>
+
+<a href="https://www.mochimedia.com/games/play/_v687814">https://www.mochimedia.com/games/play/_v687814</a>
+
+<a href="https://www.mochimedia.com/games/play/_v776899">https://www.mochimedia.com/games/play/_v776899</a>
+
+<a href="https://www.mochimedia.com/games/play/the-color-lines">https://www.mochimedia.com/games/play/the-color-lines</a>
+
+<a href="https://www.mochimedia.com/games/play/_v312167">https://www.mochimedia.com/games/play/_v312167</a>
+
+<a href="https://www.mochimedia.com/games/play/_v744572">https://www.mochimedia.com/games/play/_v744572</a>
+
 <h2>Main features</h2>
 This wiki is for programmers. More precisely, it’s for programmers who favor the “learn by example” approach.
 I don’t know about you, but I’ve ready plenty of flash games where all they present are fragments of applications and small, contrived bits of code to illustrate a given point. Now, without question, that is sometimes precisely what you want. Oftentimes, however, what you really want is a whole application that is explained in its entirety so you can see how all the pieces fit together as you explore it little by little. This is precisely what this wiki seeks to do.
-<h3>Simply setting</h3>
-<script src="https://gist.github.com/870317.js?file=Board%2CPiece%2CGasket%26%26Plugin%20Setting"></script>
 
-<h3>Game configuration</h3>
-<script src="https://gist.github.com/870325.js?file=Game%20configuration"></script>
-<h3>Global logging</h3>
-<script src="https://gist.github.com/875713.js?file=The%20system%20unique%20logging"></script>
-<h3>The ChessVO</h3>
-<script src="https://gist.github.com/875717.js?file=The%20ChessVO"></script>
-<h3>The ChessPiecesManager</h3>
-<script src="https://gist.github.com/875708.js?file=The%20ChessPiecesManager"></script>
-<h2>Contents at a Glance</h2>
-<h3>About the Author</h3>
-<h3>About the Technical Reviewer</h3>
-<h3>Acknowledgments</h3>
-<h3>Preface</h3>
-<h3>Chapter 1: Introduction</h3>
-<h3>Chapter 2: Getting Started</h3>
-<h3>Chapter 3: Essentials</h3>
-<h3>Chapter 4: Your First Game</h3>
-<h3>Chapter 5: Game Building Blocks</h3>
-<h3>Chapter 6: AI In-Depth</h3>
-<h3>Chapter 7: Game Center</h3>
-<h3>Chapter 8: Out of the Ordinary</h3>
-<h2>Are you looking for other helps?</h2>
-<h3>BitBoard</h3>
-@see:<a href="http://blog.lookbackon.com/2010/04/08/bitboards/">http://blog.lookbackon.com/2010/04/08/bitboards/</a>
-<h3>Board Representation</h3>
-@see:<a href="http://chessprogramming.wikispaces.com/Board+Representation/">http://chessprogramming.wikispaces.com/Board+Representation/</a>
-<h3>MoveGeneration</h3>
-@see:<a href="http://chessprogramming.wikispaces.com/Move+Generation">http://chessprogramming.wikispaces.com/Move+Generation</a>
-<h2>Conclusion</h2>
-This just about wraps up introducing the GODPAPER framework, thanks very much for your time. I hope you enjoyed it and remember we only scratched the surface of some of the fantastic effects that can be made with the framework. Please do check out the GODPAPER framework website at <a href="http://www.godpaper.com">www.godpaper.com</a> for some fantastic examples of the framework and how others have taken it to the next level with Flex integration!
+<h2>Tutorials</h2>
+See:http://blog.lookbackon.com/?p=2469
+<h2>Q & A </h2>
+See:http://www.lookbackon.com/qa/

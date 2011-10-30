@@ -47,34 +47,40 @@ I of course refer here to the constants of the physical world:
 This wiki is for programmers. More precisely, it’s for programmers who favor the “learn by example” approach.
 I don’t know about you, but I’ve ready plenty of flash games where all they present are fragments of applications and small, contrived bits of code to illustrate a given point. Now, without question, that is sometimes precisely what you want. Oftentimes, however, what you really want is a whole application that is explained in its entirety so you can see how all the pieces fit together as you explore it little by little. This is precisely what this wiki seeks to do.
 
-<h2>GODPAPER Roadmap<h2>
+<h2>GODPAPER Roadmap</h2>
 
-<h3>Current Releases<h3>
-TheRealKnight 1.0.0
-_Work in progress..._
-**Good-Old-Fashioned-AI**
-* Uninformed Search
-* Simulated evolution
-**Simplicity of Flex application**
-* Mxml application
-* Green thread
-* Cross plant-form deployment
+<h3>Current Releases</h3>
 
-<h3>Future Releases<h3>
-TheRealKnight 2.0
-_Work in planning..._
-**Strong AI**
-* Informed Search
-* Knowledge Represetaion
-* Evolutionary Computation
-* Neural Networks I
-* Intelligent Agents
+**TheRealKnight 1.0.0**(Work in progress...)
 
-<h3>Future areas of investigation, not scheduled yet.<h3>
+*Good-Old-Fashioned-AI*
 
-* Neural Networks II
-* Biologically Inspired
-* Hybrid Models
+Uninformed Search
+Simulated evolution
+
+*Simplicity of Flex application*
+
+Mxml application
+Green thread
+Cross plant-form deployment 
+
+<h3>Future Releases</h3>
+
+**TheRealKnight 2.0**(Work in planning...)
+
+*Strong AI*
+
+Informed Search
+Knowledge Representation
+Evolutionary Computation
+Neural Networks I
+Intelligent Agents
+
+<h3>Future areas of investigation, not scheduled yet.</h3>
+
+Neural Networks II
+Biologically Inspired
+Hybrid Models
 
 <h2>Tutorials</h2>
 See:http://blog.lookbackon.com/?p=2469

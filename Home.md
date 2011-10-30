@@ -71,15 +71,21 @@ Cross plant-form deployment
 *Strong AI*
 
 Informed Search
+
 Knowledge Representation
+
 Evolutionary Computation
+
 Neural Networks I
+
 Intelligent Agents
 
 <h3>Future areas of investigation, not scheduled yet.</h3>
 
 Neural Networks II
+
 Biologically Inspired
+
 Hybrid Models
 
 <h2>Tutorials</h2>

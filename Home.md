@@ -60,8 +60,8 @@ Simulated evolution
 
 *Simplicity of Flex application*
 
-Mxml application
-Green thread
+Mxml application,
+Green thread,
 Cross plant-form deployment 
 
 <h3>Future Releases</h3>

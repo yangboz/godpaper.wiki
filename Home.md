@@ -66,7 +66,14 @@ Cross plant-form deployment
 
 <h3>Future Releases</h3>
 
-**TheRealKnight 2.0**(Work in planning...)
+**TheRealKnight 2.0**
+
+What-if:
+<a href="http://www.godpaper.com/godpaper/images/1/1d/GodpaperFacts.png">http://www.godpaper.com/godpaper/images/1/1d/GodpaperFacts.png</a>
+
+Work in progress:
+
+Performance enhancement(Starling,Stage3d)
 
 *Strong AI*
 
@@ -89,10 +96,10 @@ Biologically Inspired
 Hybrid Models
 
 <h2>Tutorials</h2>
-See:http://blog.lookbackon.com/?p=2469
+See:<a href="http://blog.lookbackon.com/?p=2469">http://blog.lookbackon.com/?p=2469</a>
 <h2>Downloads</h2>
-http://code.google.com/p/godpaper/downloads/list
+Link:<a href="http://code.google.com/p/godpaper/downloads/list">http://code.google.com/p/godpaper/downloads/list</a>
 <h2>Q & A </h2>
-See:http://www.lookbackon.com/qa/
+See:<a href="http://www.lookbackon.com/qa/">http://www.lookbackon.com/qa/</a>
 <h2>More</h2>
-See:http://www.godpaper.com/godpaper/index.php/Framework
+See:<a href="http://www.godpaper.com/godpaper/index.php/Framework">http://www.godpaper.com/godpaper/index.php/Framework</a>

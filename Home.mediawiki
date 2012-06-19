@@ -6,21 +6,21 @@ preferable to continuing this mortal existence. Ironically, the absence of those
 would all but guarantee this outcome!
 I of course refer here to the constants of the physical world:
 
-**G**, the gravitational constant, whose vigilance secures us to this very world;
+*G, the gravitational constant, whose vigilance secures us to this very world;
 
-**O**, oops;
+*O, oops;
 
-**D**,electric displacement field,also called the electric flux density;
+*D,electric displacement field,also called the electric flux density;
 
-**P**,kilogram meter per second (kg m/s);
+*P,kilogram meter per second (kg m/s);
 
-**A**,area;
+*A,area;
 
-**P**,pascal (Pa);
+*P,pascal (Pa);
 
-**E**,the electric constant, which gives rise to the properties of the electromagnetic fields our technology depends upon;
+*E,the electric constant, which gives rise to the properties of the electromagnetic fields our technology depends upon;
 
-**R**,Electrical resistance;
+*R,Electrical resistance;
 
 <h2>Games under "GODPAPER" framework</h2>
 <a href="https://www.mochimedia.com/games/play/_v331">https://www.mochimedia.com/games/play/_v331</a>
@@ -51,49 +51,51 @@ I don’t know about you, but I’ve ready plenty of flash games where all they 
 
 <h3>Current Releases</h3>
 
-**TheRealKnight 1.0.0**(Work in progress...)
+*TheRealKnight 1.0.0(Done!)
 
-*Good-Old-Fashioned-AI*
+*Good-Old-Fashioned-AI
 
-Uninformed Search
-Simulated evolution
+*Uninformed Search
 
-*Simplicity of Flex application*
+*Simulated evolution
 
-Mxml application,
-Green thread,
-Cross plant-form deployment 
+*Simplicity of Flex application
+
+*Mxml application,
+
+*Green thread,
+
+*Cross plant-form deployment 
 
 <h3>Future Releases</h3>
 
-**TheRealKnight 2.0(TheKnightErrant)**
+*TheRealKnight 2.0/TheKnightErrant(Progress)
 
-What-if:
-<a href="http://www.godpaper.com/godpaper/images/1/1d/GodpaperFacts.png">http://www.godpaper.com/godpaper/images/1/1d/GodpaperFacts.png</a>
+*What-if:<a href="http://www.godpaper.com/godpaper/images/1/1d/GodpaperFacts.png">http://www.godpaper.com/godpaper/images/1/1d/GodpaperFacts.png</a>
 
 Work in progress:
 
-Performance enhancement(Starling,Stage3d)
+*Performance enhancement(Starling,Stage3d)
 
-*Strong AI*
+*Strong AI
 
-Informed Search
+*Informed Search
 
-Knowledge Representation
+*Knowledge Representation
 
-Evolutionary Computation
+*Evolutionary Computation
 
-Neural Networks I
+*Neural Networks I
 
-Intelligent Agents
+*Intelligent Agents
 
 <h3>Future areas of investigation, not scheduled yet.</h3>
 
-Neural Networks II
+*Neural Networks II
 
-Biologically Inspired
+*Biologically Inspired
 
-Hybrid Models
+*Hybrid Models
 
 <h2>Tutorials</h2>
 See:<a href="http://blog.lookbackon.com/?p=2469">http://blog.lookbackon.com/?p=2469</a>

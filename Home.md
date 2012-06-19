@@ -66,7 +66,7 @@ Cross plant-form deployment
 
 <h3>Future Releases</h3>
 
-**TheRealKnight 2.0**
+**TheRealKnight 2.0(TheKnightErrant)**
 
 What-if:
 <a href="http://www.godpaper.com/godpaper/images/1/1d/GodpaperFacts.png">http://www.godpaper.com/godpaper/images/1/1d/GodpaperFacts.png</a>

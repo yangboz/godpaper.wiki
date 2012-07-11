@@ -75,6 +75,10 @@ I don’t know about you, but I’ve ready plenty of flash games where all they 
 
 [[http://www.godpaper.com/godpaper/images/1/1d/GodpaperFacts.png|thumb|100px]]
 
+*UML Diagram:
+
+[[http://www.godpaper.com/godpaper/images/1/1d/GodpaperUMLDiagram.jpg|thumb|100px]]
+
 Work in progress:
 
 *Performance enhancement(Starling,Stage3d)

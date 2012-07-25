@@ -96,28 +96,27 @@
 1 0 0 1
 ————
 1 1 0 0
-　　相“异或”的两“位”只要不同，结果就是1；否则为0。
-　
-　　好了，最后，即使不能算“位”操作，我仍然要把这个概念介绍给你。它就是“取补(~)”，你只要记住：如果 a = 0001，那么 ~a = 1110
-  
- 对应中国象棋，用面向对象的写法这些逻辑运算在位棋盘中就可以这样表示：
+相“异或”的两“位”只要不同，结果就是1；否则为0。
+好了，最后，即使不能算“位”操作，我仍然要把这个概念介绍给你。它就是“取补(~)”，你只要记住：如果 a = 0001，那么 ~a = 1110
+对应中国象棋，用面向对象的写法这些逻辑运算在位棋盘中就可以这样表示：
 
 ===棋盘与(&)===
-
+<code>
 public function and(value:BitBoard):BitBoard
 		{
 			var bb:BitBoard = new BitBoard(this.column,this.row);
 			for(var h:int=0;h<_row;h++)
 			{
 				for(var w:int=0;w<_column;w++)
-				{					  bb.setBitt(h,w,Boolean((value.getBitt(h,w)&this.getBitt(h,w))));
+				{	
+				  bb.setBitt(h,w,Boolean((value.getBitt(h,w)&this.getBitt(h,w))));
 				}
 			}
 			return bb;
 		}
-
+</code>
 ===棋盘或(|)===
-
+<code>
 public function or(value:BitBoard):BitBoard
 		{
 			var bb:BitBoard = new BitBoard(this.column,this.row);
@@ -130,9 +129,9 @@ public function or(value:BitBoard):BitBoard
 			}
 			return bb;
 		}
-
+</code>
 ===棋盘异或(^)===
-
+<code>
 public function xor(value:BitBoard):BitBoard
 		{
 			var bb:BitBoard = new BitBoard(this.column,this.row);
@@ -145,7 +144,7 @@ public function xor(value:BitBoard):BitBoard
 			}
 			return bb;
 		}
-
+</code>
 == 如何初始化位棋盘？ ==
 
 某些位棋盘从程序开始运行到结束都不会改变。还记得那个位棋盘数组“knight[90]”吗？(他实际上记录了当马在任意格子上时，它下一步可以走的格子。)这个数组将在程序开始执行的时候被初始化并且不再改变。其余的位棋盘将不断变化。例如“AllPieces”位棋盘。当中国象棋棋盘变化时，它也跟着变化。然而，他们的初始化方式相同。

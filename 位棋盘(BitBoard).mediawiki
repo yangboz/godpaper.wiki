@@ -1,4 +1,4 @@
-#位棋盘(BitBoard).
+位棋盘(BitBoard).
 
 = 有关位棋盘的问题 =
 
@@ -100,6 +100,7 @@
  对应中国象棋，用面向对象的写法这些逻辑运算在位棋盘中就可以这样表示：
 
 ===棋盘与(&)===
+
 public function and(value:BitBoard):BitBoard
 		{
 			var bb:BitBoard = new BitBoard(this.column,this.row);
@@ -111,7 +112,9 @@ public function and(value:BitBoard):BitBoard
 			}
 			return bb;
 		}
+
 ===棋盘或(|)===
+
 public function or(value:BitBoard):BitBoard
 		{
 			var bb:BitBoard = new BitBoard(this.column,this.row);
@@ -126,6 +129,7 @@ public function or(value:BitBoard):BitBoard
 		}
 
 ===棋盘异或(^)===
+
 public function xor(value:BitBoard):BitBoard
 		{
 			var bb:BitBoard = new BitBoard(this.column,this.row);
@@ -138,7 +142,6 @@ public function xor(value:BitBoard):BitBoard
 			}
 			return bb;
 		}
-
 
 == 如何初始化位棋盘？ ==
 

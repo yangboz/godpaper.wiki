@@ -43,9 +43,11 @@ I of course refer here to the constants of the physical world:
 
 <a href="https://www.mochimedia.com/games/play/_v744572">https://www.mochimedia.com/games/play/_v744572</a>
 
-# Screen shots
+<h2>Screen shots</h2>
 
-![Screenshot of Tic Tac Toe](https://raw.github.com/yangboz/godpaper/master/TheKnightErrant/src/assets/screenshots/tic_tac_toe.jpg)
+Screenshot of Tic Tac Toe
+
+[[https://raw.github.com/yangboz/godpaper/master/TheKnightErrant/src/assets/screenshots/tic_tac_toe.jpg]]
 
 <h2>Main features</h2>
 This wiki is for programmers. More precisely, it’s for programmers who favor the “learn by example” approach.

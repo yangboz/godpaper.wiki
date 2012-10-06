@@ -49,9 +49,17 @@ Screenshot of Tic Tac Toe
 
 [[https://raw.github.com/yangboz/godpaper/master/TheKnightErrant/src/assets/screenshots/tic_tac_toe.jpg]]
 
-![Screenshot of "ChineseChessJam"](https://raw.github.com/yangboz/godpaper/master/TheKnightErrant/src/assets/screenshots/chinese_chess_jam.jpg)
-![Screenshot of "TheChessJam"](https://raw.github.com/yangboz/godpaper/master/TheKnightErrant/src/assets/screenshots/the_chess_jam.jpg)
-![Screenshot of "TwoHitOne"](https://raw.github.com/yangboz/godpaper/master/TheKnightErrant/src/assets/screenshots/two_hit_one.png)
+Screenshot of "ChineseChessJam"
+
+[[https://raw.github.com/yangboz/godpaper/master/TheKnightErrant/src/assets/screenshots/chinese_chess_jam.jpg]]
+
+Screenshot of "TheChessJam"
+
+[[https://raw.github.com/yangboz/godpaper/master/TheKnightErrant/src/assets/screenshots/the_chess_jam.jpg]]
+
+Screenshot of "TwoHitOne"
+
+[[https://raw.github.com/yangboz/godpaper/master/TheKnightErrant/src/assets/screenshots/two_hit_one.png]]
 
 <h2>Main features</h2>
 This wiki is for programmers. More precisely, it’s for programmers who favor the “learn by example” approach.

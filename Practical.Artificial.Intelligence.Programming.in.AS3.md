@@ -7,4 +7,20 @@ by Knight Zhou.
 
 # Introduction
 
-# Table of contents
+## Notes
+
+#Chapter 1.Finite State Machine
+
+#Chapter 2.Fuzzy Logic System
+
+#Chapter 3.Searching
+
+#Chapter 4.Evaluation
+
+#Chapter 5.Artificial Neural Networks
+
+#Chapter 6.Machine Learning
+
+#Bibliography
+
+#Index.

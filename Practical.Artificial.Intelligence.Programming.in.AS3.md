@@ -1,5 +1,11 @@
-Version 0.00, last updated June 01, 2013.
-by Knight Zhou.
+Version 0.00, last updated June 11, 2013.
+by Knight Zhou(Yangbo).
+
+This work is licensed under the Creative Commons Attribution-NoDerivs-NonCommercial License.
+
+To view a copy of this license, visit [http://creativecommons.org/licenses/byndnc/1.0](http://creativecommons.org/licenses/byndnc/1.0)
+
+Additional license terms:
 
 # Preface
 

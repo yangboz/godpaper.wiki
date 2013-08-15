@@ -12,6 +12,10 @@ Additional license terms:
 This book was written for both professional AS3 programmers and chess game players.
 I have try to write this book, my first book in English to strive to improve my poor English and in-confidence of my heart(heart innocence to who supported me, inspired me, those code gurus that lighten the road to success). 
 
+"
+To every Jane and Joe programmer,chained to their computer, burning the midnight oil,striving to make a dream come true!
+"
+
 ## Acknowledgements
 
 # Introduction

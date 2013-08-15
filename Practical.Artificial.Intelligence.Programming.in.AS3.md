@@ -24,6 +24,12 @@ To every Jane and Joe programmer,chained to their computer, burning the midnight
 
 #Chapter 1.Finite State Machine
 
+##Chapter 1.1
+##Chapter 1.2
+##Chapter 1.3
+##Chapter 1.4
+Ref:http://blog.lookbackon.com/?page_id=301
+
 #Chapter 2.Fuzzy Logic System
 
 #Chapter 3.Searching

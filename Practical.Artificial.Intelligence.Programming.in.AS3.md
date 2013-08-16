@@ -32,10 +32,30 @@ A finite state machine is a device,or a model device,which has a finite number o
 
 A finite state machine (FSM) or finite state automaton (plural: automata), or simply a state machine, is a model of behavior composed of a finite number of states, transitions between those states, and actions. It is similar to a "flow graph" where we can inspect the way in which the logic runs when certain conditions are met. A finite state machine is an abstract model of a machine with a primitive internal memory.
 
-##Chapter 1.1
-##Chapter 1.2
-##Chapter 1.3
-##Chapter 1.4
+##Chapter 1.1 Introduction
+
+Games need an AI architecture that supports the straightforward creation and reuse of complex character behaviors. 
+
+Since most games rely on custom scripts for non-player characters (NPCs), only plot-essential NPCs are scripted, resulting in repetitive behaviors for other NPCs. 
+
+Since collaboration is hard to script, it is rare for NPCs to interact with each other. 
+
+Behaviors are hand-scripted, nonresumable, and dependent on the game engine. With each layer of realism, complexity increases and the tools fail.
+
+We identify five features that behaviors should exhibit. 
+
+A behavior should be responsive (react quickly to the environment), interruptible (suspendible by other behaviors or events), resumable (continue from the point of interruption), collaborative (initiate and respond to joint behavior requests), and generative (easy to create by nonprogrammers).
+
+We show how our AI architecture supports all five features simultaneously. 
+
+This paper combines an architectural solution to traditional game AI challenges: interruptible, resumable, responsive, and collaborative behaviors with high-level behavior constructs accessible to game designers with no programming knowledge to significantly reduce the content bottleneck for behavior creation.
+
+##Chapter 1.2 Code snippet:
+##Chapter 1.3 Supplmentary interpretation:
+##Chapter 1.4 Supple Interpretation:
+
+### Extensions:
+
 Ref:http://blog.lookbackon.com/?page_id=301
 Ref:http://blog.lookbackon.com/?paged=9
 

@@ -29,6 +29,7 @@ To every Jane and Joe programmer,chained to their computer, burning the midnight
 ##Chapter 1.3
 ##Chapter 1.4
 Ref:http://blog.lookbackon.com/?page_id=301
+Ref:http://blog.lookbackon.com/?paged=9
 
 #Chapter 2.Fuzzy Logic System
 

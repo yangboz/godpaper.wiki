@@ -24,6 +24,8 @@ To every Jane and Joe programmer,chained to their computer, burning the midnight
 
 #Chapter 1.Finite State Machine
 
+A finite state machine is a device,or a model device,which has a finite number of states it can be in at any given time and can operate on input to either make transitions from one state to another or to cause an output or action to take place.A finite state machine can only be in one state at any moment in time.
+
 ##Chapter 1.1
 ##Chapter 1.2
 ##Chapter 1.3

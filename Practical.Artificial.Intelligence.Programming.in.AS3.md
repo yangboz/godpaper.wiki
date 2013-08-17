@@ -57,7 +57,10 @@ This paper combines an architectural solution to traditional game AI challenges:
 ### Extensions:
 
 Ref:http://blog.lookbackon.com/?page_id=301
+
 Ref:http://blog.lookbackon.com/?paged=9
+
+Github:https://github.com/yangboz/as3FiniteStateMachine
 
 #Chapter 2.Fuzzy Logic System
 

@@ -44,7 +44,7 @@ Behaviors are hand-scripted, nonresumable, and dependent on the game engine. Wit
 
 We identify five features that behaviors should exhibit. 
 
-A behavior should be **responsive **(react quickly to the environment), **interruptible **(suspendible by other behaviors or events), **resumable **(continue from the point of interruption), **collaborative** (initiate and respond to joint behavior requests), and **generative** (easy to create by nonprogrammers).
+A behavior should be **responsive**(react quickly to the environment), **interruptible**(suspendible by other behaviors or events), **resumable**(continue from the point of interruption), **collaborative** (initiate and respond to joint behavior requests), and **generative** (easy to create by nonprogrammers).
 
 We show how our AI architecture supports all five features simultaneously. 
 

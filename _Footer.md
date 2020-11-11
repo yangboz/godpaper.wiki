@@ -1,1 +1,1 @@
-https://en.wikipedia.org/wiki/MuZero
+https://www.cs.swarthmore.edu/~eroberts/cs91/projects/ethics-of-ai/index.html
